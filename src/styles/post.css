@@ -538,8 +538,8 @@
 }
 
 /* Specific fixes for common CSS framework conflicts */
-.katex .base,
-.katex .strut,
+.katex .katex-base,
+.katex .katex-strut,
 .katex .mathit,
 .katex .mathrm,
 .katex .mathbf,
