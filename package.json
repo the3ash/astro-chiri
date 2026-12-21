@@ -22,7 +22,7 @@
   "dependencies": {
     "@astrojs/mdx": "^6.0.3",
     "@astrojs/rss": "^4.0.20",
-    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/sitemap": "^3.7.8",
     "astro": "^6.4.6",
     "astro-og-canvas": "^0.13.3",
     "canvaskit-wasm": "^0.42.0",
