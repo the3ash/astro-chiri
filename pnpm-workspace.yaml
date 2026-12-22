@@ -2,3 +2,5 @@ allowBuilds:
   '@parcel/watcher': false
   esbuild: false
   sharp: false
+overrides:
+  rehype-katex>katex: $katex
